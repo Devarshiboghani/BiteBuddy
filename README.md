@@ -98,18 +98,6 @@ The Real Admin has full access to administrative operations.
 - Manage settings
 - Perform add/edit/delete operations
 
-### 👀 Demo Admin
-
-```text
-Role: demoAdmin
-```
-
-The Demo Admin is designed specifically for recruiters and portfolio visitors.
-
-It can explore important Admin Panel sections but cannot perform sensitive or destructive operations.
-
----
-
 ## 🛠️ Tech Stack
 
 ### Frontend
