@@ -6,28 +6,9 @@ The project includes a responsive customer website and a dedicated Admin Panel f
 
 ---
 
-## 🌐 Live Demo
-
-### 👤 Customer Website
-
-**Live Demo:**
-
-<a href="https://bitebuddy-frontend-cyan.vercel.app/" target="_blank">
-🚀 Open BiteBuddy Customer Website
-</a>
-
-### 🔐 Admin Panel
-
-**Admin Panel:**
-
-<a href="https://bitebuddy-admin-five.vercel.app/" target="_blank">
-🔐 Open BiteBuddy Admin Panel
-</a>
----
-
 ## 🔐 Admin Panel Demo Access
 
-Recruiters / HR can explore the BiteBuddy Admin Panel using the **Demo Admin account**.
+Admin can explore the BiteBuddy Admin Panel using the **Demo Admin account**.
 
 ### Demo Credentials
 
@@ -178,6 +159,48 @@ The Admin Panel is protected at both the frontend and backend levels. Even if a 
 
 ---
 
+## 🚀 Installation & Setup
+
+Follow these steps to run the BiteBuddy project locally.
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Devarshiboghani/BiteBuddy.git
+cd BiteBuddy
+```
+
+### 2. Setup Backend
+
+Open the project directory and navigate to the Backend folder:
+
+```bash
+cd Backend
+npm install
+npm run server
+```
+
+### 3. Setup Admin Panel
+
+Open a new terminal from the project root directory:
+
+```bash
+cd Frontend
+cd Admin
+npm install
+npm run dev
+```
+
+### 4. Setup Customer Website
+
+Open another new terminal from the project root directory:
+
+```bash
+cd Frontend
+cd BiteBuddy
+npm install
+npm run dev
+```
 
 ## 📸 Screenshots
 
@@ -248,24 +271,6 @@ BiteBuddy/
 │
 ├── .gitignore
 └── README.md
-```
-
----
-
-## 🚀 Deployment
-
-BiteBuddy is designed as a full-stack application with separate frontend, backend, database, image storage, and payment integration.
-
-### Deployment
-
-```text
-Customer Frontend → [BiteBuddy Customer Website](https://bitebuddy-frontend-cyan.vercel.app/)
-Admin Panel       → [BiteBuddy Admin Panel](https://bitebuddy-admin-five.vercel.app/)
-Backend API       → [BiteBuddy Backend API](https://bitebuddy-backend-nu.vercel.app/)
-Database          → MongoDB
-Images            → Cloudinary
-Payments          → Razorpay
-```
 ---
 
 ## ⚙️ Environment Variables
