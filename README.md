@@ -192,6 +192,7 @@ npm run dev
 
 ## 📁 Project Structure
 
+```text
 BiteBuddy/
 │
 ├── Backend/
@@ -203,6 +204,7 @@ BiteBuddy/
 │   └── server.js
 │
 ├── Frontend/
+│   │
 │   ├── Admin/
 │   │   ├── public/
 │   │   └── src/
@@ -212,9 +214,21 @@ BiteBuddy/
 │       └── src/
 │
 ├── screenshots/
+│   ├── home.png
+│   ├── menu.png
+│   ├── product-details.png
+│   ├── cart.png
+│   ├── checkout.png
+│   ├── dashboard.png
+│   ├── products.png
+│   ├── category.png
+│   ├── users.png
+│   ├── orders.png
+│   └── payments.png
 │
 ├── .gitignore
 └── README.md
+```
 
 ## 📸 Screenshots
 
