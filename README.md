@@ -202,6 +202,34 @@ npm install
 npm run dev
 ```
 
+## 📁 Project Structure
+
+```text
+BiteBuddy/
+│
+├── Backend/
+│   ├── config/
+│   ├── controllers/
+│   ├── Midllerware/
+│   ├── models/
+│   ├── routes/
+│   └── server.js
+│
+├── Frontend/
+│   ├── Admin/
+│   │   ├── public/
+│   │   └── src/
+│   │
+│   └── BiteBuddy/
+│       ├── public/
+│       └── src/
+│
+├── screenshots/
+│
+├── .gitignore
+└── README.md
+---
+
 ## 📸 Screenshots
 
 ### 👤 Customer Website
@@ -242,52 +270,6 @@ npm run dev
 
 #### 💳 Payments
 ![Admin Payments](screenshots/payments.png)
-
----
-
-## 📁 Project Structure
-
-```text
-BiteBuddy/
-│
-├── Backend/
-│   ├── config/
-│   ├── controllers/
-│   ├── Midllerware/
-│   ├── models/
-│   ├── routes/
-│   └── server.js
-│
-├── Frontend/
-│   ├── Admin/
-│   │   ├── public/
-│   │   └── src/
-│   │
-│   └── BiteBuddy/
-│       ├── public/
-│       └── src/
-│
-├── screenshots/
-│
-├── .gitignore
-└── README.md
----
-
-## ⚙️ Environment Variables
-
-Sensitive credentials should never be committed to GitHub.
-
-Examples of sensitive configuration include:
-
-```text
-MongoDB connection
-JWT secret
-Cloudinary credentials
-Razorpay keys
-Backend URLs
-```
-
-These should be stored in environment variables and excluded using `.gitignore`.
 
 ---
 
