@@ -204,7 +204,6 @@ npm run dev
 
 ## 📁 Project Structure
 
-```text
 BiteBuddy/
 │
 ├── Backend/
@@ -228,7 +227,6 @@ BiteBuddy/
 │
 ├── .gitignore
 └── README.md
----
 
 ## 📸 Screenshots
 
@@ -272,6 +270,7 @@ BiteBuddy/
 ![Admin Payments](screenshots/payments.png)
 
 ---
+
 
 ## ⭐ Project
 
